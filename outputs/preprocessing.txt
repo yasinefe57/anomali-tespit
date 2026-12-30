@@ -1,0 +1,10 @@
+Toplam kayıt: 1650 | normal: 1500 | anomali: 150
+Model sütunları: ['Temperature', 'Vibration', 'Pressure', 'Motor_RPM', 'Current', 'Working_Hours']
+Model dışı sütunlar: ['Record_ID', 'Machine_ID', 'Failure_Type', 'Is_Anomaly', 'Maintenance_Note', 'Archived_Task']
+Eğitim (normal %70): 1050
+Doğrulama (normal %10): 150
+Test: 450 = 300 normal (%20) + 150 anomali
+Eğitim girdisi X boyutu: (1050, 6) | hedef Y boyutu: (1050, 6) (Y = X)
+Doğrulama girdisi boyutu: (150, 6) | hedef boyutu: (150, 6)
+Test girdisi boyutu: (450, 6) | test etiket boyutu: (450,)
+Bir batch: girdi (32, 6), hedef (32, 6)

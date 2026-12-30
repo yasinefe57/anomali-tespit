@@ -1,0 +1,2 @@
+Yeniden yükleme doğrulaması: 450 test kaydında en büyük fark = 0.00e+00 -> EŞLEŞTİ
+predict.py (ayrı süreç, eğitimsiz): 20/20 kayıtta hata ve karar EŞLEŞTİ

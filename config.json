@@ -1,0 +1,17 @@
+{
+  "model_name": "Model A (MSE)",
+  "model_file": "anomaly_model.keras",
+  "scaler_file": "scaler.pkl",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "threshold": 0.046619921922683716,
+  "threshold_percentile": 95,
+  "error_metric": "mean_squared_error_per_sample_on_scaled_features",
+  "huber_delta": 1.0
+}

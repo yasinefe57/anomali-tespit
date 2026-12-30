@@ -1,0 +1,22 @@
+[GEÇTİ] 1. Normal çalışma değerleri
+    beklenen=NORMAL sonuç=NORMAL | hata=0.000832 eşik=0.046620
+[GEÇTİ] 2. Aşırı sıcaklık
+    beklenen=ANOMALI sonuç=ANOMALI | hata=7.608521 eşik=0.046620
+[GEÇTİ] 3. Yüksek titreşim
+    beklenen=ANOMALI sonuç=ANOMALI | hata=16.267088 eşik=0.046620
+[GEÇTİ] 4. Negatif motor devri
+    beklenen=HATA sonuç=HATA | Fiziksel sınır dışı: Motor_RPM = -500 (geçerli aralık 0 - 20000)
+[GEÇTİ] 5. Eksik sensör bilgisi
+    beklenen=HATA sonuç=HATA | Eksik sensör bilgisi: Pressure
+[GEÇTİ] 6. Sayısal alana metin
+    beklenen=HATA sonuç=HATA | Sayısal olmayan değer: Current = 'yüksek'
+[GEÇTİ] 7. Tüm sensörler sıfır
+    beklenen=HATA sonuç=HATA | Tüm sensör değerleri sıfır: makine kapalı veya sensör bağlantısı kopuk olabilir. Tahmin yapılmadı.
+[GEÇTİ] 8a. Makine M01 (bakım/arşiv kaydı 1)
+    beklenen=NORMAL sonuç=NORMAL | hata=0.000832 eşik=0.046620
+[GEÇTİ] 8b. Makine M02 (bakım/arşiv kaydı 2)
+    beklenen=NORMAL sonuç=NORMAL | hata=0.000832 eşik=0.046620
+
+Senaryo 8 karşılaştırması: iki makinenin sonucu BİREBİR AYNI. Model yalnızca 6 sensör değerini kullanır; Machine_ID, bakım notu ve arşiv kaydı tahmini etkilemez.
+
+Toplam: 9/9 test geçti
